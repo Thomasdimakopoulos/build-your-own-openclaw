@@ -9,6 +9,8 @@ from rich.console import Console
 from mybot.cli.chat import chat_command
 from mybot.utils.config import Config
 
+import utils.transport
+import utils.session
 app = typer.Typer(
     name="my-bot",
     help="my-bot: Personal AI Assistant",
