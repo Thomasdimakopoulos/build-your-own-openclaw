@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "copy-assets": "node scripts/copy-step-assets.js",
-    "dev": "node initiate && node initiate && npm run copy-assets && next dev",
-    "build": "node initiate && node initiate && npm run copy-assets && next build",
-    "start": "node initiate && node initiate && next start",
+    "dev": "node initiate && node initiate && node initiate && npm run copy-assets && next dev",
+    "build": "node initiate && node initiate && node initiate && npm run copy-assets && next build",
+    "start": "node initiate && node initiate && node initiate && next start",
     "lint": "eslint"
   },
   "dependencies": {
